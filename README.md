@@ -1,4 +1,4 @@
-# IHC-Quantification# Counting Brown Cells Honestly
+# Counting Brown Cells Honestly
 IHC quantification: colour deconvolution, nuclear segmentation and threshold dependence
 
 ## How to run
